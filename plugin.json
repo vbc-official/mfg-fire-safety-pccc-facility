@@ -1,0 +1,17 @@
+{
+  "name": "mfg-fire-safety-pccc-facility",
+  "displayName": "Hoàn thiện hồ sơ Phòng cháy chữa cháy (PCCC) và phương án thoát nạn cơ sở",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/mfg-fire-safety-pccc-facility",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Hoàn thiện hồ sơ Phòng cháy chữa cháy (PCCC) và phương án thoát nạn cơ sở - Rà soát và hoàn thiện bộ hồ sơ quản lý Phòng cháy chữa cháy (PCCC) và Cứu nạn cứu | AI Skill Sản xuất & ISO",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Áp dụng skill mfg-fire-safety-pccc-facility cho nghiệp vụ hiện tại",
+    "Kiểm tra dữ liệu đầu vào và checklist nghiệm thu cho mfg-fire-safety-pccc-facility"
+  ]
+}
